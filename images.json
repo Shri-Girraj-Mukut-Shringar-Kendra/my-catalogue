@@ -464,9 +464,16 @@
     "category": "SHANKAR SET",
     "images": [
       {
+        "id": "1sUZCZxRtf9EEvfq_rE3f_Wgj3kG32eYC",
+        "designNo": "DN-1482",
+        "name": "SHANKAR SET_1",
+        "url": "https://drive.google.com/thumbnail?id=1sUZCZxRtf9EEvfq_rE3f_Wgj3kG32eYC&sz=w800",
+        "date": "2026-12-20T08:22:15.522Z"
+      },
+      {
         "id": "1AY9xMtLBWGKLjUt1B_BGztJmXM_lI-uq",
         "designNo": "DN-050",
-        "name": "SHANKAR SET_1",
+        "name": "SHANKAR SET_2",
         "url": "https://drive.google.com/thumbnail?id=1AY9xMtLBWGKLjUt1B_BGztJmXM_lI-uq&sz=w800",
         "date": "2026-10-07T09:20:29.189Z"
       }
