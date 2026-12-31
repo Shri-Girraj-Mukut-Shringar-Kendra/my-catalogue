@@ -1292,16 +1292,23 @@
     "category": "Ramdarbar",
     "images": [
       {
+        "id": "1KMupHFURPHWyDgAfL6eEtHf0Uif1Bc0L",
+        "designNo": "DN-1542",
+        "name": "Ramdarbar_1",
+        "url": "https://drive.google.com/thumbnail?id=1KMupHFURPHWyDgAfL6eEtHf0Uif1Bc0L&sz=w800",
+        "date": "2026-12-31T09:26:06.287Z"
+      },
+      {
         "id": "1TGBy5vKyt3aI_UDos5tQ5oqcliMMYzUU",
         "designNo": "DN-139",
-        "name": "Ramdarbar_1",
+        "name": "Ramdarbar_2",
         "url": "https://drive.google.com/thumbnail?id=1TGBy5vKyt3aI_UDos5tQ5oqcliMMYzUU&sz=w800",
         "date": "2026-05-09T11:00:52.782Z"
       },
       {
         "id": "1sAMRDpgVf5VpoyQrkv_gZchQhz3qMdWb",
         "designNo": "DN-140",
-        "name": "Ramdarbar_2",
+        "name": "Ramdarbar_3",
         "url": "https://drive.google.com/thumbnail?id=1sAMRDpgVf5VpoyQrkv_gZchQhz3qMdWb&sz=w800",
         "date": "2026-05-09T11:00:52.617Z"
       }
@@ -1754,6 +1761,13 @@
   {
     "category": "Other Items",
     "images": [
+      {
+        "id": "1AiX6d9P4dwqK-cNiZxNnavi97k6UsWtF",
+        "designNo": "DN-1543",
+        "name": "Chokdra..png",
+        "url": "https://drive.google.com/thumbnail?id=1AiX6d9P4dwqK-cNiZxNnavi97k6UsWtF&sz=w800",
+        "date": "2026-12-31T09:06:45.222Z"
+      },
       {
         "id": "1jt6aHg518aeoX03jdM6IFMSHA81KVIVW",
         "designNo": "DN-1540",
